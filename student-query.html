@@ -31,7 +31,7 @@ output:empty{display:none}output.error{background:#fff0eb;color:#93280e}
 <output aria-live="polite"></output>
 </form></main>
 <script>
-const url='https://nxtwavenikshith.app.n8n.cloud/webhook-test/student-query';
+const url='https://nxtwavenikshith.app.n8n.cloud/webhook/student-query';
 const form=document.querySelector('form'),btn=form.querySelector('button'),out=form.querySelector('output');
 function reply(data){
  if(Array.isArray(data))return data.map(reply).join('\n');
